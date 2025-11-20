@@ -1,0 +1,69 @@
+[debug] [2025-11-17T14:13:39.918Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:13:39.922Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:13:39.958Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:13:39.958Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:13:39.990Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:13:39.991Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:13:39.992Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:13:39.993Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:13:40.000Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:13:40.000Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:13:40.003Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:13:40.003Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:14:56.547Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:14:56.548Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:14:56.551Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:14:56.551Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:14:56.554Z] Checked if tokens are valid: true, expires at: 1763390850107
+[debug] [2025-11-17T14:14:56.555Z] Checked if tokens are valid: true, expires at: 1763390850107
+[debug] [2025-11-17T14:14:56.558Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-11-17T14:14:58.411Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-11-17T14:14:58.411Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2025-11-17T14:30:11.770Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:30:11.774Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:30:11.826Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:30:11.826Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:30:11.853Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:30:11.854Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:30:11.856Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:30:11.857Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:30:11.863Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:30:11.863Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:30:11.866Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:30:11.866Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:39:56.077Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:39:56.080Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:39:56.114Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:39:56.114Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:39:56.574Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:39:56.574Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:39:56.575Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:39:56.576Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:39:56.579Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:39:56.580Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-17T14:39:56.581Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-17T14:39:56.581Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-18T06:47:38.878Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-18T06:47:38.882Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-18T06:47:38.969Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-18T06:47:38.969Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-18T06:47:39.613Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-18T06:47:39.613Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-18T06:47:39.615Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-18T06:47:39.615Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-18T06:47:39.626Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-18T06:47:39.627Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-18T06:47:39.628Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-18T06:47:39.628Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-20T13:38:59.132Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-20T13:38:59.135Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-20T13:38:59.189Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-20T13:38:59.189Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-20T13:38:59.226Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-20T13:38:59.226Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-20T13:38:59.227Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-20T13:38:59.227Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-20T13:38:59.235Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-20T13:38:59.235Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
+[debug] [2025-11-20T13:38:59.237Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-20T13:38:59.238Z] > authorizing via signed-in user (aqsa.gull.dev.ai99@gmail.com)
